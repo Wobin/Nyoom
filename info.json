@@ -1,0 +1,21 @@
+{
+	"name": "Nyoom",
+	"description": "Plays a positional sound that travels from a Sister Novitiate to her target when Swift Response is used.",
+	"version": "1.0.0",
+	"author": "Wobin",
+	"homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/1726",
+	"source": "https://github.com/Wobin/Nyoom",
+	"funding": {
+		"kofi": "https://ko-fi.com/wobin_dwonderdog"
+	},
+	"nexusId": "1726",
+	"order": {
+		"require": [
+			"SimpleAudio"
+		],
+		"this_after": [
+			"SimpleAudio"
+		],
+		"this_before": []
+	}
+}
